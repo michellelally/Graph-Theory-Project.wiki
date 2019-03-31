@@ -12,13 +12,18 @@ Match a string to the regular expression to the equivalent NFA built
 ## **Steps:**
 1. The user should enter either a singular or list of expressions in infix notation that they want to check if it matches a string of text. The expression should include any of the following characters: 
 . Concatenation of characters, the 2 characters together. 
+
 | Alternation of characters, one character or the other 
+
 * Any amount, including zero of the character
+
 ? Only zero or one of the character
+
 + Only one or more of the character
+
 a-z, A-z, 0-9 Literal charaters, the char in the strings 
 	
-**Notes:	**
+**Notes:**
 * Concatenation character does not have to be included in expression, the program should know its use is being implied. The concatenation character can still be used though if the user would prefer.
 
 * It would be appreciated to try keep the expressions at a limited length for the moment, as described in the Issues section, the program may run into a bug with recursion and cause an infinite loop. Should this occur, Ctrl+C should stop execution and the expression that caused the bug should be altered/removed 
