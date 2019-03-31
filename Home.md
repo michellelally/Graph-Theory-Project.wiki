@@ -23,15 +23,16 @@ Match a string to the regular expression to the equivalent NFA built
 * + Only one or more of the character
 
 * a-z, A-z, 0-9 Literal charaters, the char in the strings 
-	
+
+2. The user then can enter the string or a list of strings they want to check the expression against. These strings can be numbers or letters. The user should refrain from using characters as it may cause issues with the special characters. 
+
+3. Once these have been entered, running the program is the next step which will output a True or False as to whether the string was matched against the expression and a list of all expression and strings. 
+
 **Notes:**
 * Concatenation character does not have to be included in expression, the program should know its use is being implied. The concatenation character can still be used though if the user would prefer.
 
 * It would be appreciated to try keep the expressions at a limited length for the moment, as described in the Issues section, the program may run into a bug with recursion and cause an infinite loop. Should this occur, Ctrl+C should stop execution and the expression that caused the bug should be altered/removed 
 
-2. The user then can enter the string or a list of strings they want to check the expression against. These strings can be numbers or letters. The user should refrain from using characters as it may cause issues with the special characters. 
-
-3. Once these have been entered, running the program is the next step which will output a True or False as to whether the string was matched against the expression and a list of all expression and strings. 
 
 **# How it's done**
 1. Infix to Postfix Conversion Algorithm
