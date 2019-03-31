@@ -35,5 +35,5 @@ Match a string to the regular expression to the equivalent NFA built
 
 
 **# How it's done**
-1. Infix to Postfix Conversion Algorithm
+1. [Infix to Postfix Conversion Algorithm](https://github.com/michellelally/Graph-Theory-Project/wiki/Infix-to-Postfix-Conversion-Algorithm)
 2. Postfix to NFA Conversion Algorithm 
