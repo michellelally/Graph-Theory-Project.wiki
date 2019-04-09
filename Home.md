@@ -12,17 +12,17 @@ Match a string to the regular expression to the equivalent NFA built
 ## **Steps:**
 1. The user should enter either a singular or list of expressions in infix notation that they want to check if it matches a string of text. The expression should include any of the following characters: 
 
-*  . Concatenation of characters, the 2 characters together. 
+ . Concatenation of characters, the 2 characters together. 
 
-*  | Alternation of characters, one character or the other 
+| Alternation of characters, one character or the other 
 
-*  * Any amount, including zero of the character
+ * Any amount, including zero of the character
 
-*  ? Only zero or one of the character
+ ? Only zero or one of the character
 
-*  + Only one or more of the character
+ + Only one or more of the character
 
-*  a-z, A-z, 0-9 Literal charaters, the char in the strings 
+ a-z, A-z, 0-9 Literal charaters, the char in the strings 
 
 2. The user then can enter the string or a list of strings they want to check the expression against. These strings can be numbers or letters. The user should refrain from using characters as it may cause issues with the special characters. 
 
