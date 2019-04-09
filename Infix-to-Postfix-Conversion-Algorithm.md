@@ -19,24 +19,24 @@ Once this has all been done, the expression must be converted to postfix notatio
 
 A more psuedocode kind of algorithm for the Shunting Yard...
 
-`Read in 1 character at a time, we'll call it 'c'`
-`Check if c = '('`
-	`If c is a '(', add/push c to a stack`
-`Check if c = ')'`
-	`If c is a ')'`
-		`Check if the last character added to the stack is a '('`
-		`While the last character added is not a '('`
-			`Take the character at the top of the stack and append it to the postfix expression`
-			`Remove the character from the stack `
-`If c is a special character, ., |, *, ?, +`
-	`Check the character at the top of the stack and compare the precedence values`
-	`If c's precedence > the character on the stack, `
-		`Pop the character off the stack and and append it to the postfix expression `
-		`Remove the character from the stack`
-	`Else if c's precedence < the character on the stack,`
-		`Put c onto the stack`
-`Else`
-	`Put c on the stack `
-`While the stack is not empty`
-	`Pop the characters from the stack into the postfix expression`
+* `Read in 1 character at a time, we'll call it 'c'`
+* `Check if c = '('`
+* 	`If c is a '(', add/push c to a stack`
+* `Check if c = ')'`
+* 	`If c is a ')'`
+* 		`Check if the last character added to the stack is a '('`
+* 		`While the last character added is not a '('`
+* 			`Take the character at the top of the stack and append it to the postfix expression`
+* 			`Remove the character from the stack `
+* `If c is a special character, ., |, *, ?, +`
+* 	`Check the character at the top of the stack and compare the precedence values`
+* 	`If c's precedence > the character on the stack, `
+* 		`Pop the character off the stack and and append it to the postfix expression `
+* 		`Remove the character from the stack`
+* 	`Else if c's precedence < the character on the stack,`
+* 		`Put c onto the stack`
+* `Else`
+* 	`Put c on the stack `
+* `While the stack is not empty`
+* 	`Pop the characters from the stack into the postfix expression`
 
