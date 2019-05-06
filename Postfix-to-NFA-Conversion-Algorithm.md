@@ -19,35 +19,54 @@ The procedure used is as follows:
 Thompsons Construction Psuedocode...
 
 An NFA class will contain an inital and an accept state which will both have a label for the character and at least one arrow and at most 2 arrows
+
 Read in 1 character at a time, we'll call it 'c'
 If c = '.'
 	Pop 2 NFA's off the stack
+
 	Take an arrow from the accept state of the first NFA 
+
 	Set it to equal to the initial state of the second NFA
+
 	This creates a new NFA 
+
 	Append the new NFA to the stack
 
 If c = '|'
 	Pop 2 NFA's off the stack
+
 	A new initial and accept state needs to be created
+
 	Take the arrows of the new initial state and join it to the inital state of the first and second NFA 
+
 	Take the arrows of the new accept state and join accept states of the first and second NFA to the new accept state
 
 If c = '*'
 	Pop single nfa from the stack 
+
 	Create new initial and accept states
+
 	Take an arrow from the new initial state and join it to the NFA's initial state
+
         Take an arow from the initial state and let it equal an accept state
+
 	Join the old accept state to the new accept state
+
 	This creates a new NFA 
+
 	Append it to the stack
 	
 if c = '+'
 	Pop single nfa from the stack 
+
 	Create new initial and accept states
+
 	Take an arrow from the new initial state and join it to the NFA's initial state
+
 	Join the old accept state to the NFA's initial state
+
 	Take an edge from the NFA's initial state and join it to the new accept state
+
 	This creates a new NFA 
 	Append it to the stack
 
